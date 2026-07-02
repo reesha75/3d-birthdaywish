@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unwrap a magical birthday surprise — a gift box, fireworks, confetti, and a birthday cake with candles to blow out.">
+  <title>Your Surprise! | Birthday Surprise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bg-mode="surprise">
+
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">✨ Birthday</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="wishes.html">Wishes</a></li>
+      <li><a href="memories.html">Special</a></li>
+      <li><a href="surprise.html" class="active">Surprise</a></li>
+      <li><a href="music.html">Music</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle Navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="page-header">
+    <h1>Your Birthday Surprise</h1>
+    <p>Something very special is waiting for you...</p>
+  </header>
+
+  <!-- Gift Box Section -->
+  <section class="gift-wrapper" id="gift-section" style="padding: 20px;">
+
+    <p style="font-size: 1.3rem; color: var(--lavender); margin-bottom: 30px; text-align:center;">🎁 Click to Open Your Gift</p>
+
+    <div class="gift-box-container" id="gift-box-container">
+      <div class="gift-box">
+        <div class="gift-box-bow"></div>
+        <div class="gift-box-lid"></div>
+        <div class="gift-box-body"></div>
+      </div>
+    </div>
+
+    <!-- Revealed Content After Gift Opens -->
+    <div class="reveal-container" id="reveal-container">
+
+      <h2 class="glow-text" style="font-family: var(--font-heading); font-size: 3rem; margin-bottom: 15px; margin-top: 40px;">
+        Happy Birthday! 🎉
+      </h2>
+      <p style="font-size: 1.15rem; color: var(--lavender); max-width: 600px; margin-bottom: 40px;">
+        You are the most precious soul in this universe. Today, the stars aligned just for you. 
+        May your day be filled with infinite joy, boundless love, and all the magic your heart can hold. ❤️
+      </p>
+
+      <!-- Birthday Cake with Interactive Candles -->
+      <div class="cake-section" id="cake-section">
+        <h3 style="font-family: var(--font-heading); color: var(--gold); margin-bottom: 20px; font-size: 1.4rem;">
+          🎂 Make a Wish & Blow the Candles!
+        </h3>
+        <p style="color: var(--lavender); margin-bottom: 20px; font-size: 0.9rem;">Click each candle or use your microphone to blow them out</p>
+
+        <div class="cake-box">
+          <div class="candles-container">
+            <div class="candle"><div class="candle-flame"></div><div class="candle-smoke"></div></div>
+            <div class="candle"><div class="candle-flame"></div><div class="candle-smoke"></div></div>
+            <div class="candle"><div class="candle-flame"></div><div class="candle-smoke"></div></div>
+            <div class="candle"><div class="candle-flame"></div><div class="candle-smoke"></div></div>
+            <div class="candle"><div class="candle-flame"></div><div class="candle-smoke"></div></div>
+          </div>
+          <div class="cake-layer-top">
+            <div class="cream-drip"></div>
+          </div>
+          <div class="cake-layer"></div>
+          <div class="cake-plate"></div>
+        </div>
+
+        <button class="btn-premium" id="mic-blow-btn" style="margin-top: 25px;">
+          🎤 Use Microphone to Blow
+        </button>
+      </div>
+
+      <!-- Final Countdown Trigger -->
+      <div style="margin-top: 60px; text-align:center;">
+        <h3 style="font-family: var(--font-heading); color: var(--lavender); margin-bottom: 15px; font-size: 1.2rem;">
+          Ready for the Grand Finale?
+        </h3>
+        <button class="btn-gold" id="final-countdown-btn">
+          🎆 Launch Celebration
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Countdown Overlay -->
+  <div class="countdown-overlay" id="countdown-overlay">
+    <div class="countdown-number" id="countdown-number">3</div>
+  </div>
+
+  <!-- Easter Egg -->
+  <button class="easter-egg-btn" title="?">✦</button>
+  <div class="modal-overlay" id="egg-overlay"></div>
+  <div class="easter-egg-modal glass-panel" id="egg-modal">
+    <div class="easter-egg-content">
+      <h3>🌹 You Found the Secret! 🌹</h3>
+      <p>The biggest surprise isn't the fireworks or the gifts. It's how much you're truly loved. Every single day. 💫</p>
+      <button class="btn-premium" id="egg-close">Close</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

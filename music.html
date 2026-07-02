@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beautiful music player with vinyl record, audio visualizer, and a curated birthday playlist.">
+  <title>Music Player | Birthday Surprise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bg-mode="music">
+
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">✨ Birthday</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="wishes.html">Wishes</a></li>
+      <li><a href="memories.html">Special</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+      <li><a href="music.html" class="active">Music</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle Navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="page-header">
+    <h1>Birthday Playlist</h1>
+    <p>Music that celebrates you — press play and let the melodies flow</p>
+  </header>
+
+  <div class="music-wrapper">
+    <div class="player-container glass-panel">
+
+      <!-- Vinyl Record Area -->
+      <div class="vinyl-area">
+        <div class="vinyl-disc" id="vinyl-disc">
+          <div class="vinyl-center">
+            <div class="vinyl-hole"></div>
+          </div>
+        </div>
+        <div class="vinyl-tonearm" id="vinyl-tonearm">
+          <div class="tonearm-base"></div>
+          <div class="tonearm-stick"></div>
+          <div class="tonearm-head"></div>
+        </div>
+      </div>
+
+      <!-- Track Info -->
+      <div class="music-info">
+        <h2 class="music-title">Gentle Acoustic Birthday Waltz</h2>
+        <p class="music-artist">Antigravity Luxury Instrumental</p>
+      </div>
+
+      <!-- Audio Visualizer -->
+      <canvas id="visualizer"></canvas>
+
+      <!-- Progress Slider -->
+      <div class="slider-container">
+        <span class="time-stamp" id="time-current">0:00</span>
+        <input type="range" class="progress-bar-slider" id="progress-slider" min="0" max="100" value="0">
+        <span class="time-stamp" id="time-total">0:00</span>
+      </div>
+
+      <!-- Player Controls -->
+      <div class="player-controls">
+        <button class="control-btn prev-track" aria-label="Previous Track">⏮️</button>
+        <button class="control-btn play-pause" aria-label="Play/Pause">▶️</button>
+        <button class="control-btn next-track" aria-label="Next Track">⏭️</button>
+
+        <div class="volume-container">
+          <span>🔊</span>
+          <input type="range" class="volume-slider" id="volume-slider" min="0" max="100" value="70">
+        </div>
+      </div>
+
+      <!-- Playlist -->
+      <div class="playlist-panel">
+        <h3 class="playlist-title">🎶 Playlist</h3>
+        <ul class="playlist-tracks">
+          <li class="track-item active">
+            <span class="track-name">🎵 Gentle Acoustic Birthday Waltz</span>
+            <span class="track-duration">4:32</span>
+          </li>
+          <li class="track-item">
+            <span class="track-name">🎵 Soft Classical Piano Sonata</span>
+            <span class="track-duration">5:18</span>
+          </li>
+          <li class="track-item">
+            <span class="track-name">🎵 Twilight Whispers & Acoustic Strings</span>
+            <span class="track-duration">6:01</span>
+          </li>
+          <li class="track-item">
+            <span class="track-name">🎵 Nature Ambient Waves & Birds</span>
+            <span class="track-duration">7:45</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Easter Egg -->
+  <button class="easter-egg-btn" title="?">✦</button>
+  <div class="modal-overlay" id="egg-overlay"></div>
+  <div class="easter-egg-modal glass-panel" id="egg-modal">
+    <div class="easter-egg-content">
+      <h3>🌹 You Found the Secret! 🌹</h3>
+      <p>Every song reminds me of you. You are the melody that plays in my heart, forever. 💫</p>
+      <button class="btn-premium" id="egg-close">Close</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A breathtaking, premium birthday surprise experience crafted with love. Begin your magical journey.">
+  <title>Happy Birthday ❤️ | A Magical Celebration</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bg-mode="sky">
+
+  <!-- Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Premium Floating Navbar -->
+  <nav class="navbar" id="main-nav">
+    <a href="index.html" class="nav-brand">✨ Birthday</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="wishes.html">Wishes</a></li>
+      <li><a href="memories.html">Special</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+      <li><a href="music.html">Music</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============================
+       HERO SECTION
+       ============================ -->
+  <section class="hero-section" id="hero">
+    <h1 class="typewriter-title glow-text" id="typewriter"></h1>
+    <p class="hero-subtitle">Today is all about celebrating the most wonderful person in my life.</p>
+    <a href="#love-letter" class="btn-premium" style="animation: fadeInUp 1s 2s forwards; opacity:0;">
+      ✨ Start Journey
+    </a>
+  </section>
+
+  <!-- ============================
+       LOVE LETTER SECTION
+       ============================ -->
+  <section class="love-letter-section" id="love-letter">
+    <div class="page-header">
+      <h1>A Letter For You</h1>
+      <p>Click the golden heart to open your letter</p>
+    </div>
+
+    <div class="envelope-wrapper" id="envelope-wrapper">
+      <div class="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter">
+          <div class="letter-text" id="letter-text" data-message="My Dearest,
+
+On this beautiful day, I want you to know how incredibly special you are to me. Every moment with you is a gift I treasure deeply.
+
+Your smile lights up my world, your laughter is my favorite melody, and your heart is the most beautiful thing I've ever known.
+
+Today, I celebrate YOU — everything you are, everything you've been, and everything you're becoming.
+
+Happy Birthday, with all my love ❤️
+
+Forever Yours">
+          </div>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-heart" id="envelope-heart">💛</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       DREAM FUTURE SECTION
+       ============================ -->
+  <section class="dreams-section" id="dreams">
+    <div class="page-header">
+      <h1>Our Dream Future</h1>
+      <p>Beautiful dreams we'll make come true, together</p>
+    </div>
+
+    <div class="dreams-grid">
+      <div class="dream-card">
+        <div class="dream-card-inner">
+          <div class="dream-icon">✈️</div>
+          <h3>Travel</h3>
+          <p>Exploring the world together, hand in hand, creating unforgettable adventures across every continent.</p>
+        </div>
+      </div>
+      <div class="dream-card">
+        <div class="dream-card-inner">
+          <div class="dream-icon">🏔️</div>
+          <h3>Adventures</h3>
+          <p>Conquering mountains, diving into oceans, and chasing sunsets at the edge of the earth.</p>
+        </div>
+      </div>
+      <div class="dream-card">
+        <div class="dream-card-inner">
+          <div class="dream-icon">🌟</div>
+          <h3>Success</h3>
+          <p>Building our dreams into reality, supporting each other through every triumph and milestone.</p>
+        </div>
+      </div>
+      <div class="dream-card">
+        <div class="dream-card-inner">
+          <div class="dream-icon">📸</div>
+          <h3>Memories</h3>
+          <p>Filling albums with laughter, joy, and all the little moments that make life extraordinary.</p>
+        </div>
+      </div>
+      <div class="dream-card">
+        <div class="dream-card-inner">
+          <div class="dream-icon">💖</div>
+          <h3>Happiness</h3>
+          <p>A lifetime of love, warmth, and pure happiness — because you deserve nothing less.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Easter Egg Button (subtle, hidden in corner) -->
+  <button class="easter-egg-btn" title="?">✦</button>
+
+  <!-- Easter Egg Modal -->
+  <div class="modal-overlay" id="egg-overlay"></div>
+  <div class="easter-egg-modal glass-panel" id="egg-modal">
+    <div class="easter-egg-content">
+      <h3>🌹 You Found the Secret! 🌹</h3>
+      <p>Here's a hidden truth: You are the reason this entire universe of stars, love, and magic exists. Never forget how loved you are. Happy Birthday, beautiful soul. 💫</p>
+      <button class="btn-premium" id="egg-close">Close</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

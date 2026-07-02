@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Heartfelt birthday wishes — flip each card to reveal a special message.">
+  <title>Birthday Wishes | Birthday Surprise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bg-mode="wishes">
+
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">✨ Birthday</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="wishes.html" class="active">Wishes</a></li>
+      <li><a href="memories.html">Special</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+      <li><a href="music.html">Music</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle Navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="page-header">
+    <h1>Birthday Wishes</h1>
+    <p>Hover or tap each card to reveal your special wish</p>
+  </header>
+
+  <div class="wishes-container">
+
+    <!-- Wish 1 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">🎂</div>
+          <h3>Happy Birthday!</h3>
+        </div>
+        <div class="wish-back">
+          <p>May this year bring you endless joy, laughter, and all the birthday cake you can eat! 🎉</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 2 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">🌟</div>
+          <h3>You Deserve It All</h3>
+        </div>
+        <div class="wish-back">
+          <p>You deserve all the happiness in the world — and then some. Today and every day. ✨</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 3 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">💫</div>
+          <h3>Dream Big</h3>
+        </div>
+        <div class="wish-back">
+          <p>May every dream you've ever had become your beautiful reality. The universe is listening. 🌠</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 4 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">💖</div>
+          <h3>Thank You</h3>
+        </div>
+        <div class="wish-back">
+          <p>Thank you for being the most amazing person. Your kindness changes lives — especially mine. 🌹</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 5 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">😊</div>
+          <h3>Your Smile</h3>
+        </div>
+        <div class="wish-back">
+          <p>Your smile makes everything brighter. It's like sunshine after a storm — pure and healing. ☀️</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 6 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">🎁</div>
+          <h3>You Are a Gift</h3>
+        </div>
+        <div class="wish-back">
+          <p>The greatest gift the world has ever received is you. Never stop being your wonderful self. 🎀</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 7 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">🦋</div>
+          <h3>Fly High</h3>
+        </div>
+        <div class="wish-back">
+          <p>Spread your wings and soar. There are no limits to what you can achieve. The sky is just the beginning. 🌈</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 8 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">🌺</div>
+          <h3>Beautiful Soul</h3>
+        </div>
+        <div class="wish-back">
+          <p>Inside and out, you are extraordinary. The world is a better place because you're in it. 💐</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wish 9 -->
+    <div class="wish-card">
+      <div class="wish-card-inner">
+        <div class="wish-front">
+          <div class="wish-icon">🔮</div>
+          <h3>Magic Awaits</h3>
+        </div>
+        <div class="wish-back">
+          <p>This year is going to be absolutely magical. I can feel it in my heart — great things are coming your way. 🪄</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Easter Egg -->
+  <button class="easter-egg-btn" title="?">✦</button>
+  <div class="modal-overlay" id="egg-overlay"></div>
+  <div class="easter-egg-modal glass-panel" id="egg-modal">
+    <div class="easter-egg-content">
+      <h3>🌹 You Found the Secret! 🌹</h3>
+      <p>If I could grant one wish, it would be for you to see yourself the way I see you — absolutely perfect. 💫</p>
+      <button class="btn-premium" id="egg-close">Close</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
